@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GradeBook.classes.BookGrade">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAADEAgAAAAAAAAAACAAAAAAAAAAAAAAAAAAABgEAA=</HashCode>
+      <FileName>classes\BookGrade.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Exam">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABBAAQAAQAkAEAAAAAAAAAAAAAAABIQAAASEEAAQ=</HashCode>
+      <FileName>classes\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Person">
+    <Position X="1.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAAAAAEAAQABgAEAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>classes\Person.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Student">
+    <Position X="3.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAgACAAAAAgAAAAAEAAA=</HashCode>
+      <FileName>classes\Student.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Teacher">
+    <Position X="5.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAgAAAAIAAAAgAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>classes\Teacher.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

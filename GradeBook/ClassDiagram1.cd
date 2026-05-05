@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GradeBook.classes.Person" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAEAAAEAAQABgAEAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>classes\Person.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Exam">
+    <Position X="1.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABBAAQAAQAkAEAAAAAAAAAAAAAAABIQAAASEEAAQ=</HashCode>
+      <FileName>classes\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.BookGrade">
+    <Position X="5.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAADEAgAAAAABAAAACAAAAEAAAAAAAEACAAAABAAAA=</HashCode>
+      <FileName>classes\BookGrade.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="GradeBook.classes.Teacher">
+    <Position X="3.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAgAAAAIAAAAgAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>classes\Teacher.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook.classes.Student">
+    <Position X="8.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAgACAAAAAgAAAAAEAAA=</HashCode>
+      <FileName>classes\Student.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="System.Collections.Generic.IEnumerable&lt;T&gt;">
+    <Position X="3.5" Y="4" Width="1.5" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
